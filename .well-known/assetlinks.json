@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.baharrestocafe.twa",
+        "sha256_cert_fingerprints": ["65:AF:F3:1E:11:3F:C4:A9:B1:B4:50:7B:44:22:4A:46:1E:38:C4:CE:D3:85:38:F4:22:30:8B:F3:2D:9E:29:F6"]
+      }
+    }]
